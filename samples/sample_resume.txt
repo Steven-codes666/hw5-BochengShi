@@ -1,0 +1,11 @@
+Bocheng Shi
+
+AI Product Manager Intern, Baidu
+
+Worked on AI customer service product optimization for small and medium-sized merchants. Improved user satisfaction by optimizing conversation strategy, integrating sentiment analysis, and building a RAG-based merchant knowledge base.
+
+Key work:
+- Designed conversation SOP for customer service chatbot
+- Improved lead conversion rate through personalized lead collection cards
+- Built product metrics including satisfaction rate, negative sentiment ratio, and response efficiency
+- Collaborated with engineering and operations teams to improve product experience

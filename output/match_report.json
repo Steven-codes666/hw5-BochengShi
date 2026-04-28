@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-04-27T20:00:22.728713",
+  "score_percent": 23.75,
+  "scoring_method": "keywords=1pt, phrases=2pt",
+  "jd_stats": {
+    "label": "JD",
+    "total_words": 86,
+    "unique_keywords": 41,
+    "top_keyword": "product",
+    "top_keyword_count": 5
+  },
+  "resume_stats": {
+    "label": "Resume",
+    "total_words": 78,
+    "unique_keywords": 47,
+    "top_keyword": "product",
+    "top_keyword_count": 4
+  },
+  "matched_keywords": [
+    "building",
+    "chatbot",
+    "conversion",
+    "customer",
+    "intern",
+    "manager",
+    "metrics",
+    "optimizing",
+    "product",
+    "rate",
+    "satisfaction",
+    "service",
+    "user"
+  ],
+  "missing_keywords": [
+    "accuracy",
+    "analyze",
+    "analyzing",
+    "collaborate",
+    "conversations",
+    "dashboards",
+    "data-driven",
+    "define",
+    "defining",
+    "design",
+    "engineering",
+    "feedback",
+    "improve",
+    "improving",
+    "intelligent",
+    "language",
+    "large",
+    "model",
+    "nlp",
+    "products"
+  ],
+  "matched_phrases": [
+    "customer service",
+    "manager intern",
+    "product manager"
+  ],
+  "missing_phrases": [
+    "accuracy optimizing",
+    "analyzing user",
+    "chatbot accuracy",
+    "conversion rate",
+    "defining product",
+    "engineering improving",
+    "feedback defining",
+    "improve intelligent",
+    "improving chatbot",
+    "intelligent customer"
+  ],
+  "required_section_keywords": []
+}

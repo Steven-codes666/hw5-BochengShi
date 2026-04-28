@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-04-27T19:56:13.015416",
+  "score_percent": 1.25,
+  "scoring_method": "keywords=1pt, phrases=2pt",
+  "jd_stats": {
+    "label": "JD",
+    "total_words": 86,
+    "unique_keywords": 41,
+    "top_keyword": "product",
+    "top_keyword_count": 5
+  },
+  "resume_stats": {
+    "label": "Resume",
+    "total_words": 16,
+    "unique_keywords": 9,
+    "top_keyword": "bocheng",
+    "top_keyword_count": 1
+  },
+  "matched_keywords": [
+    "product"
+  ],
+  "missing_keywords": [
+    "accuracy",
+    "analyze",
+    "analyzing",
+    "building",
+    "chatbot",
+    "collaborate",
+    "conversations",
+    "conversion",
+    "customer",
+    "dashboards",
+    "data-driven",
+    "define",
+    "defining",
+    "design",
+    "engineering",
+    "feedback",
+    "improve",
+    "improving",
+    "intelligent",
+    "intern"
+  ],
+  "matched_phrases": [],
+  "missing_phrases": [
+    "accuracy optimizing",
+    "analyzing user",
+    "chatbot accuracy",
+    "conversion rate",
+    "customer service",
+    "defining product",
+    "engineering improving",
+    "feedback defining",
+    "improve intelligent",
+    "improving chatbot"
+  ],
+  "required_section_keywords": []
+}

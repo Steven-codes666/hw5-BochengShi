@@ -1,0 +1,11 @@
+AI Product Manager Intern
+
+We are looking for an AI Product Manager Intern to improve intelligent customer service products. The role involves analyzing user feedback, defining product requirements, working with engineering teams, improving chatbot accuracy, optimizing conversion rate, and building data-driven product dashboards.
+
+Responsibilities include:
+- Analyze customer service conversations
+- Improve AI chatbot response quality
+- Work with NLP and large language model systems
+- Define product requirements and user stories
+- Track metrics such as satisfaction, retention, conversion, and response time
+- Collaborate with engineering, design, and operations teams
